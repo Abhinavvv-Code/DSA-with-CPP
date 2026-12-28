@@ -1,3 +1,7 @@
+// Problem: Rotate Array by K Positions
+// Given an array of n integers, rotate the array
+// by k positions.
+
 #include<iostream>
 using namespace std;
 
