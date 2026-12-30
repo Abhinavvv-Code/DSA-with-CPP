@@ -15,7 +15,7 @@ int main(){
     }
     int a = 0;
     for(int i = 0; i<n; i++){
-        if(arr[i] != 0){
+        if(arr[i]!= 0){
             temp = arr[i];
             arr[i] = arr[a];
             arr[a] = temp;
